@@ -30,6 +30,7 @@ export const media = {
   greatwallHall: m('greatwall-hall', { zh: '长城工程科技会议专题会会场', en: 'Great Wall Engineering Forum session' }, { zh: '清华大学', en: 'Tsinghua University' }),
   hebtuHall: m('hebtu-hall', { zh: '东亚代数拓扑会议会场', en: 'East Asian Conference on Algebraic Topology' }, { zh: '河北师范大学', en: 'Hebei Normal University' }),
   tjuHall: m('tju-hall', { zh: '2025 代谢药学学术大会会场', en: '2025 Metabolic Pharmacy Conference' }, { zh: '天津大学', en: 'Tianjin University' }),
+  biostCover: m('biost-cover', { zh: 'BioST-2026 与 WCOH-2026 会议手册封面', en: 'Conference book cover, BioST-2026 and WCOH-2026' }, { zh: '大会组委会', en: 'Conference organizers' }),
   himisGroup: m('himis-group', { zh: '“生物医学中的数学智能”研讨会与会人员合影', en: 'Participants of the workshop on Mathematical Intelligence in Biomedicine' }, { zh: '实验室', en: 'The laboratory' }),
   himisWu: m('himis-wu', { zh: '邬荣领在研讨会上作学术报告', en: 'Rongling Wu speaking at the workshop' }, { zh: '实验室', en: 'The laboratory' }),
   qianhaiPoster: m('qianhai-poster', { zh: '2026 年前海医学学术讲堂第七讲海报', en: 'Poster of the seventh Qianhai Medical Lecture, 2026' }, { zh: '南方医科大学深圳医院', en: 'Shenzhen Hospital of Southern Medical University' }),

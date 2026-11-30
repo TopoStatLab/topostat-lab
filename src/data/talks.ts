@@ -147,5 +147,9 @@ export const talks: Talk[] = [
     venue: { zh: '南方医科大学深圳医院，2026 年前海医学学术讲堂第七讲', en: 'Shenzhen Hospital of Southern Medical University, seventh Qianhai Medical Lecture' },
     href: '/news/qianhai-lecture-2026/',
   },
-  { date: '2026-12', venue: { zh: '香港', en: 'Hong Kong' } },
+  {
+    date: '2026-12-02', title: same('Topological Genetics: An Integrative Framework for Mapping the Genetic Architecture of Complex Traits'),
+    venue: { zh: '第六届世界生物科学与技术大会（BioST-2026）暨首届世界健康大会（WCOH-2026）全体大会，香港', en: 'Plenary Forum, 6th World Biological Science and Technology Conference (BioST-2026) and 1st World Congress on Health (WCOH-2026), Hong Kong' },
+    href: 'https://biost2026.lmsii.org/',
+  },
 ]
