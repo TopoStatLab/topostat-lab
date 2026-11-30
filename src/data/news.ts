@@ -95,6 +95,14 @@ export const news: NewsItem[] = [
 
 export const events: EventItem[] = [
   {
+    date: '2026-12-01', until: '2026-12-04', kind: 'conference',
+    title: { zh: '第六届世界生物科学与技术大会（BioST-2026）暨首届世界健康大会（WCOH-2026）', en: '6th World Biological Science and Technology Conference (BioST-2026) and 1st World Congress on Health (WCOH-2026)' },
+    place: { zh: '香港，铜锣湾皇冠假日酒店', en: 'Crowne Plaza Hong Kong Causeway Bay' },
+    people: { zh: '邬荣领 12 月 2 日在全体大会作报告《拓扑遗传学：解析复杂性状遗传结构的整合框架》', en: 'Rongling Wu speaks at the plenary forum on 2 December: “Topological Genetics: An Integrative Framework for Mapping the Genetic Architecture of Complex Traits”' },
+    href: 'https://biost2026.lmsii.org/',
+    image: media.biostCover,
+  },
+  {
     date: '2026-11-13', kind: 'workshop',
     title: { zh: '生物医学中的数学智能', en: 'Mathematical Intelligence in Biomedicine' },
     place: { zh: '深圳，河套数学与交叉学科研究院', en: 'Hetao Institute of Mathematics and Interdisciplinary Sciences, Shenzhen' },
