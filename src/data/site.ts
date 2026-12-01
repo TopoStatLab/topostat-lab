@@ -3,6 +3,8 @@
  * details, filing numbers and analytics. Leave a field as `null` to hide it.
  */
 export const site = {
+  /** 固定研究人员 headcount, from the lab's official introduction (2026-11). */
+  staff: 54,
   url: 'https://topostat.cn',
   founded: 2025,
 
