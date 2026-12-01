@@ -4,6 +4,7 @@ import PageHeading from '../components/PageHeading.astro'
 import PersonCard from '../components/PersonCard.astro'
 import { director, deputies, committeeChair, committeeMembers, members, tiers } from '../data/people'
 import { ui, t, type Lang } from '../i18n'
+import { site } from '../data/site'
 
 interface Props {
   lang: Lang
@@ -42,7 +43,7 @@ const jsonLd = [
   description={zh ? `复杂系统拓扑统计理论及应用北京市重点实验室的 ${members.length} 位研究人员：研究员、副研究员、助理研究员、博士后与学生。` : `The ${members.length} researchers of the laboratory: professors, associate and assistant professors, postdocs and students.`}
   jsonLd={jsonLd}
 >
-  <PageHeading lang={lang} title={t(ui.people, lang)} lead={zh ? `实验室现有研究人员 ${members.length} 人。研究员按姓氏拼音排列。` : `${members.length} researchers and students. Professors are listed by surname.`} />
+  <PageHeading lang={lang} title={t(ui.people, lang)} lead={zh ? `实验室现有固定研究人员 ${site.staff} 人，本页已收录 ${members.length} 位，名单持续更新。研究员按姓氏拼音排列。` : `The laboratory has ${site.staff} permanent researchers; ${members.length} are listed here so far. Professors are listed by surname.`} />
 
   <section class="section" aria-label={t(ui.people, lang)} style="padding-top:clamp(32px,5vw,56px);border-top:0">
     <div class="wrap">

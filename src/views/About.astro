@@ -94,7 +94,7 @@ const leaders = new Set([director, ...deputies].map((p) => p.id))
         </div>
       ))}
       <p class="org-more">
-        {zh ? `实验室现有研究人员 ${memberCount} 人，按研究员、副研究员、助理研究员、博士后与学生分列，见` : `The laboratory has ${memberCount} researchers and students, listed by rank on the `}
+        {zh ? `实验室全体研究人员按研究员、副研究员、助理研究员、博士后与学生分列，见` : `All researchers, listed by rank, are on the `}
         <a href={localizedPath('/people/', lang)}>{t(ui.people, lang)}</a>{zh ? '栏目。' : ' page.'}
       </p>
     </div>
